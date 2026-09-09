@@ -1,0 +1,77 @@
+{
+  "type": "FeatureCollection",
+  "name": "neernetra_demo_satellite_observations",
+  "description": "Representative satellite-observed vessel detections in Indian waters for NEERNETRA MVP demonstration. NOT authoritative vessel positions.",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "SV-1001",
+        "vessel_name": "MV Kandla Whisperer",
+        "vessel_id": "IMO-9412302",
+        "observation_time": "2026-09-06T10:20:00",
+        "source": "satellite_observation",
+        "signal_type": "radar_detection_with_ais",
+        "confidence": 0.81,
+        "has_ais": true
+      },
+      "geometry": { "type": "Point", "coordinates": [69.43, 22.64] }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "SV-1002",
+        "vessel_name": "MV Sagar Rani",
+        "vessel_id": "IMO-9412301",
+        "observation_time": "2026-09-08T09:05:00",
+        "source": "satellite_observation",
+        "signal_type": "radar_detection_with_ais",
+        "confidence": 0.79,
+        "has_ais": true
+      },
+      "geometry": { "type": "Point", "coordinates": [72.15, 19.28] }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "SV-1003",
+        "vessel_name": "MFV Bhoomika",
+        "vessel_id": "IND-456789",
+        "observation_time": "2026-09-05T09:05:00",
+        "source": "satellite_observation",
+        "signal_type": "radar_detection_with_ais",
+        "confidence": 0.72,
+        "has_ais": true
+      },
+      "geometry": { "type": "Point", "coordinates": [76.08, 9.55] }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "SV-1004",
+        "vessel_name": null,
+        "vessel_id": null,
+        "observation_time": "2026-09-07T06:10:00",
+        "source": "satellite_observation",
+        "signal_type": "radar_detection",
+        "confidence": 0.88,
+        "has_ais": false
+      },
+      "geometry": { "type": "Point", "coordinates": [78.82, 8.98] }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "SV-1005",
+        "vessel_name": null,
+        "vessel_id": null,
+        "observation_time": "2026-09-08T18:30:00",
+        "source": "satellite_observation",
+        "signal_type": "radar_detection",
+        "confidence": 0.66,
+        "has_ais": false
+      },
+      "geometry": { "type": "Point", "coordinates": [85.0, 16.6] }
+    }
+  ]
+}

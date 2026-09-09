@@ -1,0 +1,46 @@
+{
+  "type": "FeatureCollection",
+  "name": "neernetra_demo_ais_tracking",
+  "description": "Representative AIS vessel-tracking reports in Indian waters for NEERNETRA MVP demonstration. NOT authoritative AIS feeds.",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "AIS-2001",
+        "vessel_name": "MV Sagar Rani",
+        "vessel_id": "IMO-9412301",
+        "mmsi": "419001234",
+        "ais_time": "2026-09-08T09:40:00",
+        "source": "ais",
+        "tracking_status": "tracked"
+      },
+      "geometry": { "type": "Point", "coordinates": [72.12, 19.3] }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "AIS-2002",
+        "vessel_name": "MV Kandla Whisperer",
+        "vessel_id": "IMO-9412302",
+        "mmsi": "419002345",
+        "ais_time": "2026-09-06T10:45:00",
+        "source": "ais",
+        "tracking_status": "tracked"
+      },
+      "geometry": { "type": "Point", "coordinates": [69.4, 22.66] }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "AIS-2003",
+        "vessel_name": "MFV Bhoomika",
+        "vessel_id": "IND-456789",
+        "mmsi": "419889300",
+        "ais_time": "2026-09-05T09:30:00",
+        "source": "ais",
+        "tracking_status": "tracked"
+      },
+      "geometry": { "type": "Point", "coordinates": [76.06, 9.58] }
+    }
+  ]
+}

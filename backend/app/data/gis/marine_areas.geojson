@@ -1,0 +1,27 @@
+{
+  "type": "FeatureCollection",
+  "name": "neernetra_demo_marine_areas",
+  "description": "Representative Indian Marine Protected Areas for NEERNETRA MVP demonstration. NOT authoritative MPA boundaries.",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": { "id": "MPA-01", "name": "Gulf of Kutch Marine National Park", "management_level": "restricted", "ecosystem": "coral reef / mangrove" },
+      "geometry": { "type": "Polygon", "coordinates": [[[69.55, 22.45], [69.95, 22.45], [69.95, 22.75], [69.55, 22.75], [69.55, 22.45]]] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": "MPA-02", "name": "Mumbai Mangrove Wetlands", "management_level": "partial", "ecosystem": "mangrove / wetland" },
+      "geometry": { "type": "Polygon", "coordinates": [[[72.8, 19.0], [73.0, 19.0], [73.0, 19.3], [72.8, 19.3], [72.8, 19.0]]] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": "MPA-03", "name": "Gulf of Mannar Marine National Park", "management_level": "restricted", "ecosystem": "coral reef / seagrass" },
+      "geometry": { "type": "Polygon", "coordinates": [[[78.6, 8.85], [78.95, 8.85], [78.95, 9.3], [78.6, 9.3], [78.6, 8.85]]] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": "MPA-04", "name": "Coringa Wildlife Sanctuary", "management_level": "partial", "ecosystem": "mangrove / tidal wetland" },
+      "geometry": { "type": "Polygon", "coordinates": [[[82.1, 16.7], [82.4, 16.7], [82.4, 16.95], [82.1, 16.95], [82.1, 16.7]]] }
+    }
+  ]
+}

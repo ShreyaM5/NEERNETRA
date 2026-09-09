@@ -1,0 +1,97 @@
+{
+  "type": "FeatureCollection",
+  "name": "neernetra_demo_fisheries_zones",
+  "description": "Representative Indian fishing ground reference zones for NEERNETRA MVP demonstration. NOT authoritative fisheries data.",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "FZ-01",
+        "name": "Gulf of Kutch Inshore Fishing Ground",
+        "zone_type": "EEZ inshore",
+        "primary_catch": ["Shrimp", "Indian mackerel"],
+        "estimated_annual_value_usd": 42000000,
+        "vessel_count": 480
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[69.0, 22.3], [69.8, 22.3], [69.8, 22.9], [69.0, 22.9], [69.0, 22.3]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "FZ-02",
+        "name": "Saurashtra Shelf Grounds (Veraval)",
+        "zone_type": "coastal",
+        "primary_catch": ["Sardine", "Croaker"],
+        "estimated_annual_value_usd": 28000000,
+        "vessel_count": 310
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[69.9, 20.4], [70.6, 20.4], [70.6, 21.0], [69.9, 21.0], [69.9, 20.4]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "FZ-03",
+        "name": "Mumbai Offshore Trawl Ground",
+        "zone_type": "offshore",
+        "primary_catch": ["Bombay duck", "Croaker"],
+        "estimated_annual_value_usd": 35000000,
+        "vessel_count": 520
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[71.6, 18.7], [72.4, 18.7], [72.4, 19.5], [71.6, 19.5], [71.6, 18.7]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "FZ-04",
+        "name": "Kochi-Cochin Sardine Grounds",
+        "zone_type": "coastal",
+        "primary_catch": ["Sardine", "Mackerel"],
+        "estimated_annual_value_usd": 52000000,
+        "vessel_count": 640
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[75.9, 9.2], [76.6, 9.2], [76.6, 10.0], [75.9, 10.0], [75.9, 9.2]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "FZ-05",
+        "name": "Gulf of Mannar Lagoon Grounds",
+        "zone_type": "inshore",
+        "primary_catch": ["Pearl", "Chank", "Prawn"],
+        "estimated_annual_value_usd": 29000000,
+        "vessel_count": 380
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[78.5, 8.8], [79.3, 8.8], [79.3, 9.4], [78.5, 9.4], [78.5, 8.8]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "FZ-06",
+        "name": "Andhra Offshore Grounds (Visakhapatnam)",
+        "zone_type": "offshore",
+        "primary_catch": ["Croaker", "Bream"],
+        "estimated_annual_value_usd": 38000000,
+        "vessel_count": 470
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[83.0, 16.9], [83.9, 16.9], [83.9, 17.6], [83.0, 17.6], [83.0, 16.9]]]
+      }
+    }
+  ]
+}

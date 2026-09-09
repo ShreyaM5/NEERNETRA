@@ -1,0 +1,47 @@
+{
+  "type": "FeatureCollection",
+  "name": "neernetra_demo_coastal_regions",
+  "description": "Representative Indian coastal reference points for NEERNETRA MVP demonstration. NOT authoritative.",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": { "id": "CR-01", "name": "Kandla Port Coast", "country": "India", "coast_type": "industrial" },
+      "geometry": { "type": "Point", "coordinates": [69.55, 22.9] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": "CR-02", "name": "Veraval Coast", "country": "India", "coast_type": "fishing" },
+      "geometry": { "type": "Point", "coordinates": [70.35, 20.9] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": "CR-03", "name": "Mumbai Shoreline", "country": "India", "coast_type": "urban" },
+      "geometry": { "type": "Point", "coordinates": [72.85, 19.05] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": "CR-04", "name": "Ratnagiri Coast", "country": "India", "coast_type": "rural" },
+      "geometry": { "type": "Point", "coordinates": [73.3, 16.98] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": "CR-05", "name": "Kochi Coast", "country": "India", "coast_type": "industrial" },
+      "geometry": { "type": "Point", "coordinates": [76.26, 9.97] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": "CR-06", "name": "Tuticorin Coast", "country": "India", "coast_type": "fishing" },
+      "geometry": { "type": "Point", "coordinates": [78.2, 8.75] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": "CR-07", "name": "Visakhapatnam Coast", "country": "India", "coast_type": "urban" },
+      "geometry": { "type": "Point", "coordinates": [83.3, 17.7] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": "CR-08", "name": "Chennai Shoreline", "country": "India", "coast_type": "urban" },
+      "geometry": { "type": "Point", "coordinates": [80.3, 13.1] }
+    }
+  ]
+}
