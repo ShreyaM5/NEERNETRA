@@ -49,18 +49,6 @@ function rand(min: number, max: number): number {
   return min + Math.random() * (max - min);
 }
 
-function makeParticles(count: number): Particle[] {
-  const list: Particle[] = [];
-  for (let i = 0; i < count; i++) {
-    list.push({
-      lat: rand(FIELD_MIN_LAT, FIELD_MAX_LAT),
-      lng: rand(FIELD_MIN_LNG, FIELD_MAX_LNG),
-      seed: Math.random() * Math.PI * 2,
-    });
-  }
-  return list;
-}
-
 function windColor(speed: number): string {
   const s = Math.min(speed, 1.3);
   return `hsla(${48 - s * 26}, 95%, 60%, ${0.4 + s * 0.45})`;

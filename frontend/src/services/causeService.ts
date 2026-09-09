@@ -1,6 +1,8 @@
 import type { CauseAnalysisData, CauseListResponse } from "../types/cause";
 
-const BASE = "/api/cause";
+import { API_BASE } from "./apiBase";
+
+const BASE = `${API_BASE}/api/cause`;
 
 async function request<T>(path: string, init?: RequestInit): Promise<T> {
   const res = await fetch(`${BASE}${path}`, init);

@@ -3,7 +3,9 @@ import type {
   VesselIntelligence,
 } from "../types/vessel";
 
-const BASE = "/api/vessels";
+import { API_BASE } from "./apiBase";
+
+const BASE = `${API_BASE}/api/vessels`;
 
 async function request<T>(path: string, init?: RequestInit): Promise<T> {
   const res = await fetch(`${BASE}${path}`, init);

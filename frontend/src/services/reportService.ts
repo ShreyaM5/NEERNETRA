@@ -4,7 +4,9 @@ import type {
   ReportListResponse,
 } from "../types/report";
 
-const BASE = "/api/reports";
+import { API_BASE } from "./apiBase";
+
+const BASE = `${API_BASE}/api/reports`;
 
 async function request<T>(path: string, init?: RequestInit): Promise<T> {
   const res = await fetch(`${BASE}${path}`, init);

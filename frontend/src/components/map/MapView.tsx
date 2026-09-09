@@ -9,6 +9,7 @@ import { FlowOverlay } from "./FlowLayer";
 import { LayerControl, type BaseLayerKey } from "./LayerControl";
 import { BASE_LAYERS, getBaseLayer } from "./baseLayers";
 import { generateAreaReport } from "../../services/reportService";
+import { API_BASE } from "../../services/apiBase";
 import type { VesselFinding } from "../../types/vessel";
 import { InvestigationPanel } from "../investigation/InvestigationPanel";
 import { InvestigationGuide } from "../investigation/InvestigationGuide";
@@ -67,7 +68,7 @@ export function MapView() {
   const handleAreaReport = () => {
     setAreaReport({ status: "generating" });
     generateAreaReport()
-      .then((res) => setAreaReport({ status: "done", htmlUrl: `/api/reports/${res.report_id}/html` }))
+      .then((res) => setAreaReport({ status: "done", htmlUrl: `${API_BASE}/api/reports/${res.report_id}/html` }))
       .catch((err) => setAreaReport({ status: "error", message: err.message }));
   };
 

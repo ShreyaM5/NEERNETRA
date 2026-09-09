@@ -1,7 +1,9 @@
 import type { MapBounds, SpillDetail, SpillListResponse } from "../types/spill";
 import type { SpillIntelBundle } from "../types/intel";
 
-const BASE = "/api";
+import { API_BASE } from "./apiBase";
+
+const BASE = `${API_BASE}/api`;
 
 async function request<T>(path: string, init?: RequestInit): Promise<T> {
   const res = await fetch(`${BASE}${path}`, init);
