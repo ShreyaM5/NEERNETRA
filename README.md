@@ -2,7 +2,7 @@
 
 **Satellite-Driven Maritime Oil Spill Intelligence & Vessel Attribution Platform**
 
-Smart India Hackathon 2026 · **Problem Statement ID 26143** — *Leveraging satellite imagery to determine oil spills at sea along with AIS data correlations to identify the vessel responsible for the spill.*
+*Leveraging satellite imagery to determine oil spills at sea along with AIS data correlations to identify the vessel responsible for the spill.*
 
 NEERNETRA is an automated intelligence pipeline that fuses remote-sensing satellite imagery (SAR/EO) with vessel traffic data (AIS) to detect, characterise and attribute oil spills at sea — surfacing investigative leads, quantifying environmental impact and generating ready-to-share reports through a single interactive dashboard.
 
